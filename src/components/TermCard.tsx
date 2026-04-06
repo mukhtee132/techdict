@@ -74,7 +74,7 @@ export default function TermCard({ term, delay = 0 }: TermCardProps) {
             border: `1px solid ${cat?.color || "#fff"}44`,
           }}
         >
-          {cat?.emoji} {term.category}
+           {term.category}
         </span>
         <Link
           href={`/term/${term.slug}`}

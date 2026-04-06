@@ -85,7 +85,7 @@ export default function HomePage() {
               fontWeight: active ? "600" : "400",
               transition: "all 0.2s ease",
             }}>
-              {catObj?.emoji} {cat}
+               {cat}
             </button>
           );
         })}

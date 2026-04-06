@@ -51,7 +51,7 @@ export default function TermPage() {
               marginBottom: "12px",
               display: "inline-flex",
             }}>
-              {cat?.emoji} {term.category}
+              {term.category}
             </span>
             <h1 style={{ fontSize: "clamp(28px, 5vw, 48px)", fontWeight: "800", lineHeight: "1.1" }}>
               {term.term}

@@ -112,7 +112,7 @@ export default function SubmitPage() {
                 <option value="">Select a category</option>
                 {CATEGORIES.map((c) => (
                   <option key={c.name} value={c.name}>
-                    {c.emoji} {c.name}
+                    {c.name}
                   </option>
                 ))}
               </select>

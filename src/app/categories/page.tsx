@@ -44,7 +44,7 @@ export default function CategoriesPage() {
                 opacity: 0,
               }}
             >
-              <div style={{ fontSize: "32px", marginBottom: "12px" }}>{cat.emoji}</div>
+        
               <h3 style={{
                 fontFamily: "Syne, sans-serif", fontWeight: "700", fontSize: "18px",
                 color: isActive ? cat.color : "var(--text)", marginBottom: "4px",
@@ -64,7 +64,7 @@ export default function CategoriesPage() {
         <div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "24px" }}>
             <h2 style={{ fontWeight: "700", fontSize: "22px" }}>
-              {CATEGORIES.find((c) => c.name === selected)?.emoji} {selected}
+              {selected}
             </h2>
             <span style={{ color: "var(--text-muted)", fontSize: "14px" }}>
               {activeTerms.length} terms
